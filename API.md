@@ -9,6 +9,7 @@
 
 - [画像の検索](#user-content-画像の検索)
 - [画像の追加](#user-content-画像の追加)
+- [画像の一覧の取得](#user-content-画像の一覧の取得)
 
 ### 画像の検索
 
@@ -44,4 +45,26 @@ POST /image
 
 ```json
 []
+```
+
+---
+### 画像の一覧の取得
+
+```
+GET /image/all
+```
+
+|name|description|
+|---|---|
+|from|画像の開始index、デフォルトは0|
+|count|取得する個数、デフォルトは20|
+
+#### レスポンス
+
+```json
+[{
+  "keywords": ["keyword1", "keyword2"],
+  "url": "http://foo.buz/bar.jpeg"
+}, {...
+}]
 ```
