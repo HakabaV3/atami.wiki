@@ -2,7 +2,7 @@
 
 ## 一般
 
-- ENTRY POINTは `(どこ?)`
+- ENTRY POINTは `http://atami.kikurage.xyz`
 - レスポンスは基本的にjson
 
 ## 各種メソッド
