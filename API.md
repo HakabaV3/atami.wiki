@@ -26,7 +26,16 @@ GET /image/search
 #### レスポンス
 
 ```json
-["http://foo.buz/bar.jpeg", "http://..."]
+[{
+  "keywords":["LGTM"],
+  "url":"http://foo/bar.jpg",
+  "proxiedUrl":"http://atami.kikurage.xyz/image/XXXXXXXXXXXXXXXXXXXXXXX"
+},
+{
+  "keywords":["LGTM"],
+  "url":"http://hoge/fuga.png",
+  "proxiedUrl":"http://atami.kikurage.xyz/image/YYYYYYYYYYYYYYYYYYYYYYY"
+}]
 ```
 
 ---
