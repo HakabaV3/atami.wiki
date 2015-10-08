@@ -2,7 +2,7 @@
 
 ## 一般
 
-- ENTRY POINTは `http://atami.kikurage.xyz`
+- ENTRY POINTは `http://atami.kikurage.xyz/api/v1`
 - レスポンスは基本的にjson
 
 ## 各種メソッド
@@ -10,6 +10,9 @@
 - [画像の検索](#user-content-画像の検索)
 - [画像の追加](#user-content-画像の追加)
 - [画像の一覧の取得](#user-content-画像の一覧の取得)
+- [画像の削除](#user-content-画像の削除)
+- [画像のタグの追加](#user-content-画像のタグの追加)
+- [画像のタグの削除](#user-content-画像のタグの削除)
 
 ### 画像の検索
 
@@ -27,12 +30,12 @@ GET /image/search
 
 ```json
 [{
-  "keywords":["LGTM"],
+  "tags":["LGTM"],
   "url":"http://foo/bar.jpg",
   "proxiedUrl":"http://atami.kikurage.xyz/image/XXXXXXXXXXXXXXXXXXXXXXX"
 },
 {
-  "keywords":["LGTM"],
+  "tags":["LGTM"],
   "url":"http://hoge/fuga.png",
   "proxiedUrl":"http://atami.kikurage.xyz/image/YYYYYYYYYYYYYYYYYYYYYYY"
 }]
@@ -53,7 +56,7 @@ POST /image
 #### レスポンス
 
 ```json
-[]
+""
 ```
 
 ---
@@ -63,17 +66,59 @@ POST /image
 GET /image/all
 ```
 
-|name|description|
-|---|---|
-|from|画像の開始index、デフォルトは0|
-|count|取得する個数、デフォルトは20|
-
 #### レスポンス
 
 ```json
 [{
-  "keywords": ["keyword1", "keyword2"],
+  "tags": ["tag1", "tag2"],
   "url": "http://foo.buz/bar.jpeg"
 }, {...
 }]
+```
+
+---
+### 画像の削除
+
+```
+DELETE /image/:image_id
+```
+
+#### レスポンス
+
+```json
+""
+```
+
+---
+### 画像のタグの追加
+
+```
+POST /image/:image_id/tag
+```
+
+|name|description|
+|---|---|
+|tag|タグの文字列|
+
+#### レスポンス
+
+```json
+""
+```
+
+---
+### 画像のタグの削除
+
+```
+DELETE /image/:image_id/tag
+```
+
+|name|description|
+|---|---|
+|tag|タグの文字列|
+
+#### レスポンス
+
+```json
+""
 ```
