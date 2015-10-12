@@ -69,7 +69,6 @@ GET /image/:image_id
 - **contain**（[サンプル：?w=200&h=500&stretch=contain](http://atami-dev.kikurage.xyz/api/v1/image/561a75c556220a112fcb574f?w=200&h=500&stretch=contain)）
 
   アスペクト比を保持したまま、指定されたサイズに収まるよう縮小する。
-  はみ出した部分は切り捨てられる。
 
   サンプルの場合、高さを500に合わせると横がはみ出してしまうため、横幅を200に合わせている。
   
