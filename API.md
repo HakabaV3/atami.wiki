@@ -2,6 +2,6 @@
 
 ## 一般
 
-- ENTRY POINTは `http://atami.kikurage.xyz/api/v1`
+- ENTRY POINTは `https://atami.kikurage.xyz/v1`
 - レスポンスは基本的にjson
 
