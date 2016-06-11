@@ -17,7 +17,16 @@
 
 ### Get Image
 
+```
 /images/:id
+```
+
+#### parameter
+
+|name|type|description|
+|---|---|---|
+|id|UUID|image id.|
+
 
 #### response
 
