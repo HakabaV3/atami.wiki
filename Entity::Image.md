@@ -22,7 +22,7 @@
 
 ## METHODS
 
-### Search
+### Search Image
 
 ```
 GET /images/search
@@ -52,7 +52,7 @@ array of Image.
 }]
 ```
 
-### Add
+### Add Image
 
 ```
 POST /image
