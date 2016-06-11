@@ -4,7 +4,7 @@
 |---|---|---|
 |id|UUID|ID|
 |tags|string[]|tag strings|
-|url|string|original image url|
+|originalUrl|string|original image url|
 |proxiedUrl|string|proxied image url|
 
 ## METHODS
@@ -18,7 +18,7 @@
 ### Get Image
 
 ```
-/images/:id
+/image/:id
 ```
 
 #### parameter
@@ -34,7 +34,7 @@
 {
   "id": "550e8400-e29b-41d4-a716-446655440000",
   "tags":["LGTM", "animal"],
-  "url":"http://foo/bar.jpg",
+  "originalUrl":"http://foo/bar.jpg",
   "proxiedUrl":"http://atami.kikurage.xyz/v1/image/550e8400-e29b-41d4-a716-446655440000"
 }
 ```
@@ -42,7 +42,7 @@
 ### Search Image
 
 ```
-GET /images/search
+GET /image/search
 ```
 
 #### parameter
@@ -59,12 +59,12 @@ array of Image.
 [{
   "id": "550e8400-e29b-41d4-a716-446655440000",
   "tags":["LGTM", "animal"],
-  "url":"http://foo/bar.jpg",
+  "originalUrl":"http://foo/bar.jpg",
   "proxiedUrl":"http://atami.kikurage.xyz/v1/image/550e8400-e29b-41d4-a716-446655440000"
 }, {
   "id": "550e8400-e29b-41d4-a716-446655440001",
   "tags":["LGTM", "animal"],
-  "url":"http://foo/bar2.jpg",
+  "originalUrl":"http://foo/bar2.jpg",
   "proxiedUrl":"http://atami.kikurage.xyz/v1/image/550e8400-e29b-41d4-a716-446655440001"
 }]
 ```
@@ -90,7 +90,7 @@ appended Image.
 {
   "id": "550e8400-e29b-41d4-a716-446655440000",
   "tags":["LGTM", "animal"],
-  "url":"http://foo/bar.jpg",
+  "originalUrl":"http://foo/bar.jpg",
   "proxiedUrl":"http://atami.kikurage.xyz/v1/image/550e8400-e29b-41d4-a716-446655440000"
 }
 ```
