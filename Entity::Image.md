@@ -22,6 +22,11 @@
 
 ## METHODS
 
+- [Search Image](#search-image)
+- [Add Image](#add-image)
+- [Delete Image](#delete-image)
+- [Add Tags](#add-tags)
+
 ### Search Image
 
 ```
@@ -83,7 +88,7 @@ nothing.
 
 status code only.
 
-### Add tags
+### Add Tags
 
 ```
 POST /image/:id/tag
