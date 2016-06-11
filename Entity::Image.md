@@ -72,7 +72,16 @@ POST /image
 
 #### response
 
-status code only.
+appended Image.
+
+```
+{
+  "id": "550e8400-e29b-41d4-a716-446655440000",
+  "tags":["LGTM", "animal"],
+  "url":"http://foo/bar.jpg",
+  "proxiedUrl":"http://atami.kikurage.xyz/v1/image/550e8400-e29b-41d4-a716-446655440000"
+}
+```
 
 ### Delete Image
 
