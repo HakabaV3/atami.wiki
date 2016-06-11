@@ -1,7 +1,3 @@
-## URL
-
-/images/:ID
-
 ## SCHEMA
 
 |name|type|description|
@@ -11,6 +7,20 @@
 |url|string|original image url|
 |proxiedUrl|string|proxied image url|
 
+## METHODS
+
+- [Get Image](#get-image)
+- [Search Image](#search-image)
+- [Add Image](#add-image)
+- [Delete Image](#delete-image)
+- [Add Tags](#add-tags)
+
+### Get Image
+
+/images/:id
+
+#### response
+
 ```
 {
   "id": "550e8400-e29b-41d4-a716-446655440000",
@@ -19,13 +29,6 @@
   "proxiedUrl":"http://atami.kikurage.xyz/v1/image/550e8400-e29b-41d4-a716-446655440000"
 }
 ```
-
-## METHODS
-
-- [Search Image](#search-image)
-- [Add Image](#add-image)
-- [Delete Image](#delete-image)
-- [Add Tags](#add-tags)
 
 ### Search Image
 
