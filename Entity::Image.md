@@ -1,4 +1,4 @@
-# Properties
+## Schema
 
 |name|type|description|
 |---|---|---|
